@@ -33,9 +33,22 @@ Una plataforma web para que los vecinos reporten contenedores desbordados o roto
 
 [![Ver el video de SiGeRU](media/sigeru-poster.jpg)](media/sigeru-720p.mp4)
 
-*Presentación de SiGeRU con las voces del equipo (MP4, 720p). Hacé clic en la imagen para verlo.*
+*Versión A: presentación de SiGeRU con las grabaciones reales del equipo en la defensa final (MP4, 720p, 2:47). Hacé clic en la imagen para verlo.*
 
 </div>
+
+<details>
+<summary>🤖 Versión B: el mismo video narrado con las voces del equipo clonadas por IA</summary>
+
+<div align="center">
+
+[![SiGeRU, versión con voces clonadas por IA](media/sigeru-B-poster.jpg)](media/sigeru-B-720p.mp4)
+
+</div>
+
+Experimento: un guion nuevo leído por cada integrante con su propia voz, clonada a partir de las grabaciones de la defensa con **XTTS-v2** (Coqui), y cada frase verificada con **Whisper**. El video lo indica en pantalla todo el tiempo. Son las mismas animaciones y la misma música que la versión A (MP4, 720p, 2:42).
+
+</details>
 
 <details>
 <summary>🎞️ Demo oficial de la aplicación (grabación del equipo)</summary>
